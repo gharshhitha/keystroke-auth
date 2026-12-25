@@ -63,5 +63,4 @@ FRR measures the proportion of legitimate test samples rejected by the system. F
 - This project demonstrates a proof of concept rather than production-ready authentication.
 - Verify the dataset's redistribution and usage terms before publishing.
 
-## Project Visualization
-![Typing rhythm graph](typing%20rhythm%20graph.png)
+<img width="855" height="393" alt="typing_rhythm" src="https://github.com/user-attachments/assets/bf18d788-74b4-47d1-bf1a-a323519302a2" />
